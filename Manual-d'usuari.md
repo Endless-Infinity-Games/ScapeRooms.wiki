@@ -1,4 +1,3 @@
-**Manual d'usuari:**
 
 L'objectiu principal del joc és agafar totes les estrelles sense que els policies et descobreixin.
 
