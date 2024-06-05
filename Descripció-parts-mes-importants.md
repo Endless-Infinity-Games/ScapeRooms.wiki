@@ -1,0 +1,4 @@
+Les parts més importants del nostre joc, són la hitbox del camp de visió del policia per detectar al jugador, les colisions de les parets per a que ni el jugador ni els policies puguin atravesar-les. Les estrelles també han de desapareixer una vegada el jugador passi per sobre i el comptador s'ha de sumar.
+Si el jugador passa pel camp de visió dels policies, el jugador fa una animació i el joc es reinicia desde el principi, posant el comptador a 0 estrelles.
+Per el menú de pausa, es important que el joc es pugui reanudar i seguir on s'ha deixat, amb la possibilitat de poder sortir completament de la partida.
+Una de les parts més importants és que la jugabilitat estigui centrada per donar comoditat al jugador.
