@@ -1,1 +1,2 @@
-Fer la descripció...
+Principalment, la idea del nostre joc era crear un personatge que s'escapés de la policia. La manera més intuitiva era incorporar agents de policia amb un camp de visió dinàmic, els quals es mouen pel mapa per capturar el jugador. Per augmentar el repte, hem decidit dispersar estrelles arreu del mapa, que han de ser recollides per avançar de nivell; així, el jugador haurà d'explorar tot el mapa per complet. Hem incorporat també un comptador d'estrelles per ajudar al jugador a rastrejar el seu progrés. El menú de pausa dissenyat permet al jugador aturar la partida en qualsevol moment per reprendre-la o sortir-ne. 
+El menú d'inici és bastant simple per donar una jugabilitat ràpida i senzilla.
